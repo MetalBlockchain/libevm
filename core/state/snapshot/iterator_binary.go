@@ -19,7 +19,7 @@ package snapshot
 import (
 	"bytes"
 
-	"github.com/ava-labs/libevm/common"
+	"github.com/MetalBlockchain/libevm/common"
 )
 
 // binaryIterator is a simplistic iterator to step over the accounts or storage

@@ -22,14 +22,14 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core/state"
-	"github.com/ava-labs/libevm/core/vm"
-	"github.com/ava-labs/libevm/params"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core/state"
+	"github.com/MetalBlockchain/libevm/core/vm"
+	"github.com/MetalBlockchain/libevm/params"
 	"github.com/holiman/uint256"
 
 	// libevm extra imports
-	"github.com/ava-labs/libevm/libevm/stateconf"
+	"github.com/MetalBlockchain/libevm/libevm/stateconf"
 )
 
 type dummyContractRef struct {

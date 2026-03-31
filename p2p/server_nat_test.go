@@ -22,9 +22,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ava-labs/libevm/common/mclock"
-	"github.com/ava-labs/libevm/internal/testlog"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/common/mclock"
+	"github.com/MetalBlockchain/libevm/internal/testlog"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 func TestServerPortMapping(t *testing.T) {

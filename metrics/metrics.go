@@ -14,7 +14,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 // Enabled is checked by the constructor functions for all of the

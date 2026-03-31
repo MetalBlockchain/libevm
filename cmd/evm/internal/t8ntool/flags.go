@@ -20,8 +20,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ava-labs/libevm/core/vm"
-	"github.com/ava-labs/libevm/tests"
+	"github.com/MetalBlockchain/libevm/core/vm"
+	"github.com/MetalBlockchain/libevm/tests"
 	"github.com/urfave/cli/v2"
 )
 

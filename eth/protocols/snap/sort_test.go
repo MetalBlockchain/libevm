@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/ava-labs/libevm/common"
+	"github.com/MetalBlockchain/libevm/common"
 )
 
 func hexToNibbles(s string) []byte {

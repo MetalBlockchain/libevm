@@ -26,10 +26,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ava-labs/libevm/crypto"
-	"github.com/ava-labs/libevm/ethdb"
-	"github.com/ava-labs/libevm/p2p"
-	"github.com/ava-labs/libevm/rpc"
+	"github.com/MetalBlockchain/libevm/crypto"
+	"github.com/MetalBlockchain/libevm/ethdb"
+	"github.com/MetalBlockchain/libevm/p2p"
+	"github.com/MetalBlockchain/libevm/rpc"
 
 	"github.com/stretchr/testify/assert"
 )

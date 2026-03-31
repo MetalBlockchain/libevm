@@ -22,7 +22,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/ava-labs/libevm/common"
+	"github.com/MetalBlockchain/libevm/common"
 )
 
 func TestEncode(t *testing.T) {

@@ -16,7 +16,7 @@
 
 package bind
 
-import "github.com/ava-labs/libevm/accounts/abi"
+import "github.com/MetalBlockchain/libevm/accounts/abi"
 
 // tmplData is the data structure required to fill the binding template.
 type tmplData struct {
@@ -91,12 +91,12 @@ import (
 	"strings"
 	"errors"
 
-	ethereum "github.com/ava-labs/libevm"
-	"github.com/ava-labs/libevm/accounts/abi"
-	"github.com/ava-labs/libevm/accounts/abi/bind"
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/event"
+	ethereum "github.com/MetalBlockchain/libevm"
+	"github.com/MetalBlockchain/libevm/accounts/abi"
+	"github.com/MetalBlockchain/libevm/accounts/abi/bind"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/event"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.

@@ -20,11 +20,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/eth"
-	"github.com/ava-labs/libevm/eth/downloader"
-	"github.com/ava-labs/libevm/log"
-	"github.com/ava-labs/libevm/node"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/eth"
+	"github.com/MetalBlockchain/libevm/eth/downloader"
+	"github.com/MetalBlockchain/libevm/log"
+	"github.com/MetalBlockchain/libevm/node"
 )
 
 // FullSyncTester is an auxiliary service that allows Geth to perform full sync

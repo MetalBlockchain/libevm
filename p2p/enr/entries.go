@@ -22,7 +22,7 @@ import (
 	"io"
 	"net"
 
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/rlp"
 )
 
 // Entry is implemented by known node record entry types.

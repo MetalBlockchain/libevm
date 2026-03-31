@@ -26,11 +26,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/common/bitutil"
-	"github.com/ava-labs/libevm/metrics"
-	"github.com/ava-labs/libevm/p2p/rlpx"
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/common/bitutil"
+	"github.com/MetalBlockchain/libevm/metrics"
+	"github.com/MetalBlockchain/libevm/p2p/rlpx"
+	"github.com/MetalBlockchain/libevm/rlp"
 )
 
 const (

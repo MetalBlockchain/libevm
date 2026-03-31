@@ -20,10 +20,10 @@ import (
 	"net"
 	"time"
 
-	"github.com/ava-labs/libevm/common/mclock"
-	"github.com/ava-labs/libevm/log"
-	"github.com/ava-labs/libevm/p2p/enr"
-	"github.com/ava-labs/libevm/p2p/nat"
+	"github.com/MetalBlockchain/libevm/common/mclock"
+	"github.com/MetalBlockchain/libevm/log"
+	"github.com/MetalBlockchain/libevm/p2p/enr"
+	"github.com/MetalBlockchain/libevm/p2p/nat"
 )
 
 const (

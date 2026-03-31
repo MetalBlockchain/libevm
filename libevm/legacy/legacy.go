@@ -22,7 +22,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ava-labs/libevm/core/vm"
+	"github.com/MetalBlockchain/libevm/core/vm"
 )
 
 var (

@@ -17,8 +17,8 @@
 package ethapi
 
 import (
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/common/hexutil"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/common/hexutil"
 )
 
 // DbGet returns the raw value of a key stored in the database.

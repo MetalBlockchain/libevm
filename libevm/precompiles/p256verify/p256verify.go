@@ -23,7 +23,7 @@ import (
 	"crypto/elliptic"
 	"math/big"
 
-	"github.com/ava-labs/libevm/params"
+	"github.com/MetalBlockchain/libevm/params"
 )
 
 // Precompile implements ECDSA verification on the P256 curve, as defined by

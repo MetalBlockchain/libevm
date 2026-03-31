@@ -17,7 +17,7 @@
 package trie
 
 import (
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/rlp"
 )
 
 func nodeToBytes(n node) []byte {

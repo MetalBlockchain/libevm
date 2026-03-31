@@ -22,7 +22,7 @@ import (
 	"errors"
 	"net"
 
-	"github.com/ava-labs/libevm/metrics"
+	"github.com/MetalBlockchain/libevm/metrics"
 )
 
 const (

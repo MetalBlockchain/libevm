@@ -5,8 +5,8 @@ import (
 	"unicode"
 
 	// Force-load native and js packages, to trigger registration
-	_ "github.com/ava-labs/libevm/eth/tracers/js"
-	_ "github.com/ava-labs/libevm/eth/tracers/native"
+	_ "github.com/MetalBlockchain/libevm/eth/tracers/js"
+	_ "github.com/MetalBlockchain/libevm/eth/tracers/native"
 )
 
 // To generate a new callTracer test, copy paste the makeTest method below into

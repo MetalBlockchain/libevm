@@ -19,9 +19,9 @@ package vm
 import (
 	"errors"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/common/math"
-	"github.com/ava-labs/libevm/params"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/common/math"
+	"github.com/MetalBlockchain/libevm/params"
 )
 
 // memoryGasCost calculates the quadratic gas for memory expansion. It does so

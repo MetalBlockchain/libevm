@@ -28,9 +28,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ava-labs/libevm/accounts/keystore"
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/accounts/keystore"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core/types"
 )
 
 // Tests that the account management snippets work correctly.

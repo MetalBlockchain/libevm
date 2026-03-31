@@ -19,8 +19,8 @@ package eth
 import (
 	"time"
 
-	"github.com/ava-labs/libevm/common/bitutil"
-	"github.com/ava-labs/libevm/core/rawdb"
+	"github.com/MetalBlockchain/libevm/common/bitutil"
+	"github.com/MetalBlockchain/libevm/core/rawdb"
 )
 
 const (

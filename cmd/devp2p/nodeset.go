@@ -23,8 +23,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/p2p/enode"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/p2p/enode"
 	"golang.org/x/exp/slices"
 )
 

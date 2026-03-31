@@ -23,9 +23,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ava-labs/libevm/internal/cmdtest"
-	"github.com/ava-labs/libevm/internal/reexec"
-	"github.com/ava-labs/libevm/rpc"
+	"github.com/MetalBlockchain/libevm/internal/cmdtest"
+	"github.com/MetalBlockchain/libevm/internal/reexec"
+	"github.com/MetalBlockchain/libevm/rpc"
 )
 
 type testgeth struct {

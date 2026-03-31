@@ -17,13 +17,13 @@
 package triedb
 
 import (
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/ethdb"
-	"github.com/ava-labs/libevm/log"
-	"github.com/ava-labs/libevm/trie/triestate"
-	"github.com/ava-labs/libevm/triedb/database"
-	"github.com/ava-labs/libevm/triedb/hashdb"
-	"github.com/ava-labs/libevm/triedb/pathdb"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/ethdb"
+	"github.com/MetalBlockchain/libevm/log"
+	"github.com/MetalBlockchain/libevm/trie/triestate"
+	"github.com/MetalBlockchain/libevm/triedb/database"
+	"github.com/MetalBlockchain/libevm/triedb/hashdb"
+	"github.com/MetalBlockchain/libevm/triedb/pathdb"
 )
 
 // BackendDB defines the intersection of methods shared by [hashdb.Database] and

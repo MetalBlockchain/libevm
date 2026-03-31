@@ -21,9 +21,9 @@ import (
 	"math/big"
 	"reflect"
 
-	"github.com/ava-labs/libevm/libevm/pseudo"
-	"github.com/ava-labs/libevm/libevm/register"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/libevm/pseudo"
+	"github.com/MetalBlockchain/libevm/libevm/register"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 // Extras are arbitrary payloads to be added as extra fields in [ChainConfig]

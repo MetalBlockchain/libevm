@@ -16,7 +16,7 @@
 
 package vm
 
-import "github.com/ava-labs/libevm/libevm/options"
+import "github.com/MetalBlockchain/libevm/libevm/options"
 
 type callConfig struct {
 	unsafeCallerAddressProxying bool

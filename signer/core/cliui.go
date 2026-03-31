@@ -25,10 +25,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/ava-labs/libevm/common/hexutil"
-	"github.com/ava-labs/libevm/console/prompt"
-	"github.com/ava-labs/libevm/internal/ethapi"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/common/hexutil"
+	"github.com/MetalBlockchain/libevm/console/prompt"
+	"github.com/MetalBlockchain/libevm/internal/ethapi"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 type CommandlineUI struct {

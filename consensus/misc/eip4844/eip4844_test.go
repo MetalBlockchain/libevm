@@ -21,7 +21,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ava-labs/libevm/params"
+	"github.com/MetalBlockchain/libevm/params"
 )
 
 func TestCalcExcessBlobGas(t *testing.T) {

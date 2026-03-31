@@ -22,8 +22,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ava-labs/libevm/metrics"
-	"github.com/ava-labs/libevm/metrics/internal"
+	"github.com/MetalBlockchain/libevm/metrics"
+	"github.com/MetalBlockchain/libevm/metrics/internal"
 )
 
 func TestMain(m *testing.M) {

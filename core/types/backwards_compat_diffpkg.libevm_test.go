@@ -23,9 +23,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	. "github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/libevm/ethtest"
-	"github.com/ava-labs/libevm/rlp"
+	. "github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/libevm/ethtest"
+	"github.com/MetalBlockchain/libevm/rlp"
 )
 
 func TestHeaderRLPBackwardsCompatibility(t *testing.T) {

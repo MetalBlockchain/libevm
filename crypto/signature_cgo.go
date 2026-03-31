@@ -25,8 +25,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ava-labs/libevm/common/math"
-	"github.com/ava-labs/libevm/crypto/secp256k1"
+	"github.com/MetalBlockchain/libevm/common/math"
+	"github.com/MetalBlockchain/libevm/crypto/secp256k1"
 )
 
 // Ecrecover returns the uncompressed public key that created the given signature.

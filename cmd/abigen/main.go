@@ -24,12 +24,12 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ava-labs/libevm/accounts/abi/bind"
-	"github.com/ava-labs/libevm/cmd/utils"
-	"github.com/ava-labs/libevm/common/compiler"
-	"github.com/ava-labs/libevm/crypto"
-	"github.com/ava-labs/libevm/internal/flags"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/accounts/abi/bind"
+	"github.com/MetalBlockchain/libevm/cmd/utils"
+	"github.com/MetalBlockchain/libevm/common/compiler"
+	"github.com/MetalBlockchain/libevm/crypto"
+	"github.com/MetalBlockchain/libevm/internal/flags"
+	"github.com/MetalBlockchain/libevm/log"
 	"github.com/urfave/cli/v2"
 )
 

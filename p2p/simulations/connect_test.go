@@ -19,9 +19,9 @@ package simulations
 import (
 	"testing"
 
-	"github.com/ava-labs/libevm/node"
-	"github.com/ava-labs/libevm/p2p/enode"
-	"github.com/ava-labs/libevm/p2p/simulations/adapters"
+	"github.com/MetalBlockchain/libevm/node"
+	"github.com/MetalBlockchain/libevm/p2p/enode"
+	"github.com/MetalBlockchain/libevm/p2p/simulations/adapters"
 )
 
 func newTestNetwork(t *testing.T, nodeCount int) (*Network, []enode.ID) {

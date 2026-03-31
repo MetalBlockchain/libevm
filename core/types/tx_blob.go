@@ -21,10 +21,10 @@ import (
 	"crypto/sha256"
 	"math/big"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/crypto/kzg4844"
-	"github.com/ava-labs/libevm/params"
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/crypto/kzg4844"
+	"github.com/MetalBlockchain/libevm/params"
+	"github.com/MetalBlockchain/libevm/rlp"
 	"github.com/holiman/uint256"
 )
 
