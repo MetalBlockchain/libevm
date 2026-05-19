@@ -17,9 +17,9 @@
 package state
 
 import (
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/internal/libevm/pseudo"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/internal/libevm/pseudo"
 )
 
 // GetExtra returns the extra payload from the [types.StateAccount] associated

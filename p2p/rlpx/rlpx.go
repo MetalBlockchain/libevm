@@ -34,9 +34,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/ava-labs/libevm/crypto"
-	"github.com/ava-labs/libevm/crypto/ecies"
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/crypto"
+	"github.com/MetalBlockchain/libevm/crypto/ecies"
+	"github.com/MetalBlockchain/libevm/rlp"
 	"github.com/golang/snappy"
 	"golang.org/x/crypto/sha3"
 )

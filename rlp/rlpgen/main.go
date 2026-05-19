@@ -27,7 +27,7 @@ import (
 	"golang.org/x/tools/go/packages"
 )
 
-const pathOfPackageRLP = "github.com/ava-labs/libevm/rlp"
+const pathOfPackageRLP = "github.com/MetalBlockchain/libevm/rlp"
 
 func main() {
 	var (

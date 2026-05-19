@@ -22,10 +22,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ava-labs/libevm/internal/utesting"
-	"github.com/ava-labs/libevm/p2p/discover/v5wire"
-	"github.com/ava-labs/libevm/p2p/enode"
-	"github.com/ava-labs/libevm/p2p/netutil"
+	"github.com/MetalBlockchain/libevm/internal/utesting"
+	"github.com/MetalBlockchain/libevm/p2p/discover/v5wire"
+	"github.com/MetalBlockchain/libevm/p2p/enode"
+	"github.com/MetalBlockchain/libevm/p2p/netutil"
 )
 
 // Suite is the discv5 test suite.

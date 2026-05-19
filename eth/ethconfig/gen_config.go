@@ -5,13 +5,13 @@ package ethconfig
 import (
 	"time"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core"
-	"github.com/ava-labs/libevm/core/txpool/blobpool"
-	"github.com/ava-labs/libevm/core/txpool/legacypool"
-	"github.com/ava-labs/libevm/eth/downloader"
-	"github.com/ava-labs/libevm/eth/gasprice"
-	"github.com/ava-labs/libevm/miner"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core"
+	"github.com/MetalBlockchain/libevm/core/txpool/blobpool"
+	"github.com/MetalBlockchain/libevm/core/txpool/legacypool"
+	"github.com/MetalBlockchain/libevm/eth/downloader"
+	"github.com/MetalBlockchain/libevm/eth/gasprice"
+	"github.com/MetalBlockchain/libevm/miner"
 )
 
 // MarshalTOML marshals as TOML.

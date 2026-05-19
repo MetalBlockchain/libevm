@@ -22,10 +22,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ava-labs/libevm"
-	"github.com/ava-labs/libevm/core"
-	"github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/params"
+	"github.com/MetalBlockchain/libevm"
+	"github.com/MetalBlockchain/libevm/core"
+	"github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/params"
 )
 
 // Tests that the simulator starts with the initial gas limit in the genesis block,

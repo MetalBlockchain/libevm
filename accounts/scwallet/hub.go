@@ -41,10 +41,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ava-labs/libevm/accounts"
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/event"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/accounts"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/event"
+	"github.com/MetalBlockchain/libevm/log"
 	pcsc "github.com/gballet/go-libpcsclite"
 )
 

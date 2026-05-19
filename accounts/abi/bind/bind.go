@@ -29,8 +29,8 @@ import (
 	"text/template"
 	"unicode"
 
-	"github.com/ava-labs/libevm/accounts/abi"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/accounts/abi"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 // Lang is a target programming language selector to generate bindings for.

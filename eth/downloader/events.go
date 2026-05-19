@@ -16,7 +16,7 @@
 
 package downloader
 
-import "github.com/ava-labs/libevm/core/types"
+import "github.com/MetalBlockchain/libevm/core/types"
 
 type DoneEvent struct {
 	Latest *types.Header

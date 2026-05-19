@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/ava-labs/libevm/common/hexutil"
+	"github.com/MetalBlockchain/libevm/common/hexutil"
 )
 
 var _ = (*syncAggregateMarshaling)(nil)

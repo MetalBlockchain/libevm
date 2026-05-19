@@ -20,9 +20,9 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/internal/libevm/pseudo"
-	"github.com/ava-labs/libevm/params/forks"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/internal/libevm/pseudo"
+	"github.com/MetalBlockchain/libevm/params/forks"
 )
 
 // Genesis hashes to enforce below configs on.

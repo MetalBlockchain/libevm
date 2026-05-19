@@ -21,10 +21,10 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/ava-labs/libevm/common/math"
-	"github.com/ava-labs/libevm/crypto"
-	"github.com/ava-labs/libevm/p2p/enr"
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/common/math"
+	"github.com/MetalBlockchain/libevm/crypto"
+	"github.com/MetalBlockchain/libevm/p2p/enr"
+	"github.com/MetalBlockchain/libevm/rlp"
 	"golang.org/x/crypto/sha3"
 )
 

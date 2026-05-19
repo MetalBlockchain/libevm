@@ -21,10 +21,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ava-labs/libevm"
-	"github.com/ava-labs/libevm/core"
-	"github.com/ava-labs/libevm/event"
-	"github.com/ava-labs/libevm/rpc"
+	"github.com/MetalBlockchain/libevm"
+	"github.com/MetalBlockchain/libevm/core"
+	"github.com/MetalBlockchain/libevm/event"
+	"github.com/MetalBlockchain/libevm/rpc"
 )
 
 // DownloaderAPI provides an API which gives information about the current

@@ -18,8 +18,8 @@
 package stateconf
 
 import (
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/libevm/options"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/libevm/options"
 )
 
 // A StateDBCommitOption configures the behaviour of state.StateDB.Commit()

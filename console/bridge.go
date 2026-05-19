@@ -26,12 +26,12 @@ import (
 	"time"
 
 	"github.com/dop251/goja"
-	"github.com/ava-labs/libevm/accounts/scwallet"
-	"github.com/ava-labs/libevm/accounts/usbwallet"
-	"github.com/ava-labs/libevm/common/hexutil"
-	"github.com/ava-labs/libevm/console/prompt"
-	"github.com/ava-labs/libevm/internal/jsre"
-	"github.com/ava-labs/libevm/rpc"
+	"github.com/MetalBlockchain/libevm/accounts/scwallet"
+	"github.com/MetalBlockchain/libevm/accounts/usbwallet"
+	"github.com/MetalBlockchain/libevm/common/hexutil"
+	"github.com/MetalBlockchain/libevm/console/prompt"
+	"github.com/MetalBlockchain/libevm/internal/jsre"
+	"github.com/MetalBlockchain/libevm/rpc"
 )
 
 // bridge is a collection of JavaScript utility methods to bride the .js runtime

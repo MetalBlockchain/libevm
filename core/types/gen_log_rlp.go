@@ -2,7 +2,7 @@
 
 package types
 
-import "github.com/ava-labs/libevm/rlp"
+import "github.com/MetalBlockchain/libevm/rlp"
 import "io"
 
 func (obj *Log) EncodeRLP(_w io.Writer) error {

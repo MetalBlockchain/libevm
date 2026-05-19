@@ -17,10 +17,10 @@
 package state
 
 import (
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/libevm/options"
-	"github.com/ava-labs/libevm/libevm/sync"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/libevm/options"
+	"github.com/MetalBlockchain/libevm/libevm/sync"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 // A PrefetcherOption configures behaviour of trie prefetching.

@@ -30,12 +30,12 @@ import (
 	"syscall"
 
 	"github.com/dop251/goja"
-	"github.com/ava-labs/libevm/console/prompt"
-	"github.com/ava-labs/libevm/internal/jsre"
-	"github.com/ava-labs/libevm/internal/jsre/deps"
-	"github.com/ava-labs/libevm/internal/web3ext"
-	"github.com/ava-labs/libevm/log"
-	"github.com/ava-labs/libevm/rpc"
+	"github.com/MetalBlockchain/libevm/console/prompt"
+	"github.com/MetalBlockchain/libevm/internal/jsre"
+	"github.com/MetalBlockchain/libevm/internal/jsre/deps"
+	"github.com/MetalBlockchain/libevm/internal/web3ext"
+	"github.com/MetalBlockchain/libevm/log"
+	"github.com/MetalBlockchain/libevm/rpc"
 	"github.com/mattn/go-colorable"
 	"github.com/peterh/liner"
 )

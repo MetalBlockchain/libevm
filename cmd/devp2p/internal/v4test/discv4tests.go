@@ -24,9 +24,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/ava-labs/libevm/crypto"
-	"github.com/ava-labs/libevm/internal/utesting"
-	"github.com/ava-labs/libevm/p2p/discover/v4wire"
+	"github.com/MetalBlockchain/libevm/crypto"
+	"github.com/MetalBlockchain/libevm/internal/utesting"
+	"github.com/MetalBlockchain/libevm/p2p/discover/v4wire"
 )
 
 const (

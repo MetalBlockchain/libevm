@@ -21,7 +21,7 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/ava-labs/libevm/core/vm"
+	"github.com/MetalBlockchain/libevm/core/vm"
 )
 
 // Iterator for disassembled EVM instructions

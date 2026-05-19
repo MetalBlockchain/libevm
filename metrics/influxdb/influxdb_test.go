@@ -26,8 +26,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ava-labs/libevm/metrics"
-	"github.com/ava-labs/libevm/metrics/internal"
+	"github.com/MetalBlockchain/libevm/metrics"
+	"github.com/MetalBlockchain/libevm/metrics/internal"
 	influxdb2 "github.com/influxdata/influxdb-client-go/v2"
 )
 

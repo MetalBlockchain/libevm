@@ -34,7 +34,7 @@ import (
 	"time"
 
 	"github.com/davecgh/go-spew/spew"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 func TestClientRequest(t *testing.T) {

@@ -17,8 +17,8 @@
 package core
 
 import (
-	"github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/ethdb"
+	"github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/ethdb"
 )
 
 // BloomThrottling is the time to wait between processing two consecutive index sections.

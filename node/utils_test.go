@@ -20,8 +20,8 @@
 package node
 
 import (
-	"github.com/ava-labs/libevm/p2p"
-	"github.com/ava-labs/libevm/rpc"
+	"github.com/MetalBlockchain/libevm/p2p"
+	"github.com/MetalBlockchain/libevm/rpc"
 )
 
 // NoopLifecycle is a trivial implementation of the Service interface.

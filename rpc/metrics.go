@@ -20,7 +20,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ava-labs/libevm/metrics"
+	"github.com/MetalBlockchain/libevm/metrics"
 )
 
 var (

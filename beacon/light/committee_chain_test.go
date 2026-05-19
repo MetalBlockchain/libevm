@@ -21,10 +21,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ava-labs/libevm/beacon/params"
-	"github.com/ava-labs/libevm/beacon/types"
-	"github.com/ava-labs/libevm/common/mclock"
-	"github.com/ava-labs/libevm/ethdb/memorydb"
+	"github.com/MetalBlockchain/libevm/beacon/params"
+	"github.com/MetalBlockchain/libevm/beacon/types"
+	"github.com/MetalBlockchain/libevm/common/mclock"
+	"github.com/MetalBlockchain/libevm/ethdb/memorydb"
 )
 
 var (

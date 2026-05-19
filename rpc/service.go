@@ -25,7 +25,7 @@ import (
 	"sync"
 	"unicode"
 
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 var (

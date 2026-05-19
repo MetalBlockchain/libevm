@@ -17,10 +17,10 @@
 package ethtest
 
 import (
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/consensus"
-	"github.com/ava-labs/libevm/core"
-	"github.com/ava-labs/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/consensus"
+	"github.com/MetalBlockchain/libevm/core"
+	"github.com/MetalBlockchain/libevm/core/types"
 )
 
 // DummyChainContext returns a dummy that returns [DummyEngine] when its

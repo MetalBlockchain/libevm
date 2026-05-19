@@ -23,9 +23,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/ava-labs/libevm/libevm/ethtest"
-	"github.com/ava-labs/libevm/libevm/hookstest"
-	"github.com/ava-labs/libevm/params"
+	"github.com/MetalBlockchain/libevm/libevm/ethtest"
+	"github.com/MetalBlockchain/libevm/libevm/hookstest"
+	"github.com/MetalBlockchain/libevm/params"
 )
 
 func TestChainConfigHooks_Description(t *testing.T) {

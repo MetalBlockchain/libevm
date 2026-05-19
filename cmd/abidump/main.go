@@ -23,8 +23,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ava-labs/libevm/signer/core/apitypes"
-	"github.com/ava-labs/libevm/signer/fourbyte"
+	"github.com/MetalBlockchain/libevm/signer/core/apitypes"
+	"github.com/MetalBlockchain/libevm/signer/fourbyte"
 )
 
 func init() {

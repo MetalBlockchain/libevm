@@ -22,7 +22,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/ava-labs/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/core/types"
 )
 
 // Tests that batched bloom bits are correctly rotated from the input bloom

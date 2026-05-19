@@ -28,9 +28,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ava-labs/libevm/log"
-	"github.com/ava-labs/libevm/p2p/enode"
-	"github.com/ava-labs/libevm/p2p/enr"
+	"github.com/MetalBlockchain/libevm/log"
+	"github.com/MetalBlockchain/libevm/p2p/enode"
+	"github.com/MetalBlockchain/libevm/p2p/enr"
 )
 
 var discard = Protocol{

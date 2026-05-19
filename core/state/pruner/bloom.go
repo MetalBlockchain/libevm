@@ -21,9 +21,9 @@ import (
 	"errors"
 	"os"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core/rawdb"
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core/rawdb"
+	"github.com/MetalBlockchain/libevm/log"
 	bloomfilter "github.com/holiman/bloomfilter/v2"
 )
 

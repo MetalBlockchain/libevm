@@ -23,12 +23,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ava-labs/libevm/consensus"
-	"github.com/ava-labs/libevm/consensus/ethash"
-	"github.com/ava-labs/libevm/core/rawdb"
-	"github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/params"
-	"github.com/ava-labs/libevm/triedb"
+	"github.com/MetalBlockchain/libevm/consensus"
+	"github.com/MetalBlockchain/libevm/consensus/ethash"
+	"github.com/MetalBlockchain/libevm/core/rawdb"
+	"github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/params"
+	"github.com/MetalBlockchain/libevm/triedb"
 )
 
 func verifyUnbrokenCanonchain(hc *HeaderChain) error {

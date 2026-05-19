@@ -19,7 +19,7 @@ package core
 import (
 	"errors"
 
-	"github.com/ava-labs/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/core/types"
 )
 
 var (

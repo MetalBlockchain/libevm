@@ -24,7 +24,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/ava-labs/libevm/log"
+	"github.com/MetalBlockchain/libevm/log"
 )
 
 type storedCredential struct {

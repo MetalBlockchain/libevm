@@ -26,8 +26,8 @@ import (
 	"net"
 	"strings"
 
-	"github.com/ava-labs/libevm/p2p/enr"
-	"github.com/ava-labs/libevm/rlp"
+	"github.com/MetalBlockchain/libevm/p2p/enr"
+	"github.com/MetalBlockchain/libevm/rlp"
 )
 
 var errMissingPrefix = errors.New("missing 'enr:' prefix for base64-encoded record")

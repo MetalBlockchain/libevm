@@ -16,7 +16,7 @@
 
 package snapshot
 
-import "github.com/ava-labs/libevm/metrics"
+import "github.com/MetalBlockchain/libevm/metrics"
 
 // Metrics in generation
 var (

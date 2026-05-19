@@ -19,12 +19,12 @@ package parallel
 import (
 	"sync"
 
-	"github.com/ava-labs/libevm/common"
-	"github.com/ava-labs/libevm/core/types"
-	"github.com/ava-labs/libevm/core/vm"
-	"github.com/ava-labs/libevm/libevm"
-	"github.com/ava-labs/libevm/libevm/eventual"
-	"github.com/ava-labs/libevm/libevm/stateconf"
+	"github.com/MetalBlockchain/libevm/common"
+	"github.com/MetalBlockchain/libevm/core/types"
+	"github.com/MetalBlockchain/libevm/core/vm"
+	"github.com/MetalBlockchain/libevm/libevm"
+	"github.com/MetalBlockchain/libevm/libevm/eventual"
+	"github.com/MetalBlockchain/libevm/libevm/stateconf"
 )
 
 // A Handler is responsible for processing [types.Transactions] in an
